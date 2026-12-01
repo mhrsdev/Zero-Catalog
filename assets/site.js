@@ -12,7 +12,7 @@
     if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
     var g = cv.getContext('2d'); g.clearRect(0, 0, W, H);
     g.fillStyle = getComputedStyle(cv).color;
-    var pitch = (+cv.dataset.pitch || 11) * k, row = pitch * Math.sqrt(3) / 2, reach = +cv.dataset.reach || 1;
+    var pitch = (+cv.dataset.pitch || 11) * k, row = pitch * Math.sqrt(3) / 2, reach = +((box.width > 760 && cv.dataset.reachWide) || cv.dataset.reach || 1);
     var front = grow * (1.8 + 0.6);
     for (var j = 0, y = pitch * 0.6; y < H; j++, y += row) {
       for (var x = (j % 2 ? pitch / 2 : 0) + pitch * 0.6; x < W; x += pitch) {
