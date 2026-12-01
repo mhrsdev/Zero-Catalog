@@ -95,6 +95,7 @@ section { padding-block: 64px; }
 @keyframes blink { 0%, 96.4%, 100% { transform: scaleY(1); } 97.6% { transform: scaleY(0.12); } }
 .hero-text { display: grid; gap: 18px; align-content: start; }
 .hero-text .display { margin-top: 2px; }
+.display .ln { display: inline-block; }
 .hero-text p.soft { max-width: 36rem; }
 .figs { display: grid; gap: 10px; margin-top: 14px; }
 .fig { display: grid; grid-template-columns: 5.6rem 1fr; align-items: baseline; gap: 12px; padding: 14px 0 12px; border-top: 1px solid var(--line); }
