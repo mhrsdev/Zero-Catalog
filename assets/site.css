@@ -152,6 +152,7 @@ html[lang="fa"] .part-head .line { line-height: 1.7; font-weight: 380; }
 .list li:first-child { border-top: 0; }
 .list li.is-soon { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
 .shot { display: grid; gap: 12px; margin-inline: -6px; }
+.shot .zoom { display: block; border-radius: 18px; }
 .shot img { width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shot-shadow); }
 .shot figcaption { padding-inline: 6px; }
 .models { display: grid; gap: 12px; align-content: start; }
