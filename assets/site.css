@@ -222,14 +222,14 @@ footer .links a { display: inline-flex; align-items: center; min-height: 44px; t
   :root { --gutter: clamp(40px, 4.4vw, 96px); --max: 1680px; --col: clamp(40px, 4.4vw, 104px);
     --bleed: calc((100vw - min(100vw, var(--max))) / 2 + var(--gutter)); }
   .bar .wrap { height: 72px; }
-  section { padding-block: clamp(104px, 9vw, 176px); }
+  section { padding-block: clamp(88px, 6.5vw, 128px); }
   .sec-head { margin-bottom: clamp(48px, 4vw, 80px); }
   .sec-head .lead, .sec-head .soft { max-width: 36rem; }
   .h2 { font-size: clamp(2.4rem, 1.2rem + 2.2vw, 3.9rem); }
   html[lang="fa"] .h2 { font-size: clamp(2.1rem, 1.1rem + 1.8vw, 3.2rem); }
 
   /* hero: the dot field and the Orb fill the start half to the page edge; the words take the other half */
-  .hero { padding-bottom: clamp(80px, 7vw, 136px); }
+  .hero { padding-bottom: clamp(16px, 1.5vw, 32px); }
   .hero-grid { grid-template-columns: minmax(0, 11fr) minmax(0, 13fr); gap: var(--col); align-items: center; min-height: clamp(620px, calc(100vh - 72px), 1000px); }
   .stage { height: auto; align-self: stretch; min-height: 560px; margin-inline: calc(-1 * var(--bleed)) 0; padding-inline-start: var(--bleed); display: grid; place-items: center; }
   .stage .orb { position: relative; inset: auto; top: auto; translate: none; width: clamp(240px, 21vw, 400px); }
@@ -271,7 +271,7 @@ footer .links a { display: inline-flex; align-items: center; min-height: 44px; t
   .ph-b { padding-bottom: 10px; }
 
   /* features on a twelve-column grid */
-  .feature { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col); row-gap: 48px; padding-block: clamp(80px, 7vw, 136px); align-items: start; }
+  .feature { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col); row-gap: 48px; padding-block: clamp(72px, 5.5vw, 112px); align-items: start; }
   .feature > * { grid-row: 1; }
   .feature .txt { position: sticky; top: 112px; }
   .feature .txt > * { max-width: 34rem; }
