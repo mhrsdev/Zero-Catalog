@@ -64,7 +64,7 @@ html[lang="fa"] .mk { font-weight: 620; line-height: 1.7; }
 .on-night .soon { color: var(--on-night-2); border-color: var(--night-line); }
 
 /* ---- top bar ---- */
-.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 94%, transparent); border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+.bar { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid transparent; transition: border-color 0.2s; }
 .bar.scrolled { border-bottom-color: var(--line); }
 .bar .wrap { display: flex; align-items: center; gap: 8px; height: 60px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-family: var(--latin); font-weight: 560; font-size: 1.125rem; font-variation-settings: "FLAR" 100; min-height: 44px; margin-inline-end: auto; }
