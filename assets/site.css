@@ -316,3 +316,19 @@ footer .links a { display: inline-flex; align-items: center; min-height: 44px; t
 @media print { .bar, .skip { display: none; } .night { background: none; color: var(--ink); } .feature .txt { position: static; } }
 canvas[data-field] { color: var(--dot); }
 .night canvas[data-field] { color: var(--dot-night); }
+
+/* Product roadmap, aligned with the printed catalogue. */
+.roadmap-jump { display: inline-flex; gap: .55em; align-items: center; margin-block-start: .9rem; font-weight: 560; text-underline-offset: .22em; }
+.roadmap-jump span { text-decoration: none; }
+.schedule-note { margin-block: .45rem .8rem; }
+.roadmap { background: var(--stone); scroll-margin-block-start: .5rem; }
+.roadmap-grid { display: grid; gap: 2rem; }
+.roadmap-heading .h2 { margin-block: .35rem .7rem; }
+.roadmap-heading .soft { max-width: 28rem; }
+.roadmap-list { border-block-start: 1px solid var(--line); }
+.roadmap-list li { display: grid; grid-template-columns: 2.3rem minmax(0, 1fr); gap: .75rem; align-items: baseline; padding-block: 1.05rem; border-block-end: 1px solid var(--line); }
+.road-number { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: .875rem; }
+.roadmap-list h3 { font-size: 1.22rem; font-weight: 560; line-height: 1.4; margin-block-end: .2rem; }
+.roadmap-list p { color: var(--ink-2); }
+.roadmap-tools { margin-block-start: 1.1rem; }
+@media (min-width: 820px) { .roadmap-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: clamp(3rem, 7vw, 7rem); } }
