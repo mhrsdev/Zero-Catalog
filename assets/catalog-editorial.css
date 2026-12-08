@@ -40,7 +40,6 @@ h2{font-size:clamp(1.85rem,6.8vw,3.95rem);margin-block-end:.68rem}
 .stage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 60% 78%,#8a462b30,transparent 65%);z-index:-1}
 .orb{display:flex;justify-content:center;align-items:center;gap:13%;width:clamp(110px,29vw,230px);aspect-ratio:1;border-radius:50%;border:1px solid #a76e54;box-shadow:0 17px 33px #0007,inset 0 0 30px #0009;background:radial-gradient(circle at 35% 25%,#4d4039,#211d1b 47%,#100e0d 82%);z-index:1}
 .orb i{display:block;width:10%;height:22%;border-radius:99px;background:#fff2e0;box-shadow:0 0 12px #ebd2b245}
-.ring{position:absolute;width:clamp(146px,40vw,340px);aspect-ratio:1;border:1px solid #bb84663b;border-radius:50%}
 .app{background:var(--night);color:var(--on);padding-block:clamp(34px,7vw,75px)}
 .app .kicker,.road .kicker{color:#f0bba0}
 .app-grid{display:grid;gap:1.4rem}
@@ -136,18 +135,12 @@ figure.source-plate{min-width:0}
 .hero .stage{background:#1b1716;overflow:hidden;border-radius:6px}
 .hero .stage::before{inset:0;background:radial-gradient(circle at 1px 1px,#d096744d 1px,transparent 1.65px) center/12px 12px;opacity:.78;mask-image:radial-gradient(ellipse at center,#000 10%,#000a 64%,#0005 100%)}
 .hero .stage::after{inset:-10%;background:radial-gradient(ellipse at center,#a15d3f4f 0%,#82482f31 43%,transparent 73%);opacity:.8}
-.hero .ring{border-color:#db9b7762}
-.hero .ring::before,.hero .ring::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none}
-.hero .ring::before{inset:-12%;border:1px solid #b4775638}
-.hero .ring::after{inset:-1px;border:1px solid transparent;border-top-color:#e8aa83a0;border-inline-end-color:#cd8d6646}
 @media(max-width:819px){
  .hero .stage{margin-inline:calc(-1 * clamp(18px,5.5vw,48px));min-height:clamp(190px,52vw,350px);border-radius:0}
 }
 @keyframes zero-orb-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @keyframes zero-orb-copper{0%,100%{opacity:.75}50%{opacity:1}}
-@keyframes zero-orb-arc{from{transform:rotate(12deg)}to{transform:rotate(372deg)}}
 @media(prefers-reduced-motion:no-preference){
  .hero .orb{animation:zero-orb-float 7s ease-in-out infinite}
  .hero .stage::after{animation:zero-orb-copper 8s ease-in-out infinite}
- .hero .ring::after{animation:zero-orb-arc 20s linear infinite}
 }
