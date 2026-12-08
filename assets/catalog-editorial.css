@@ -131,17 +131,24 @@ figure.source-plate{min-width:0}
  .catalog-contact-links{display:grid;grid-template-columns:minmax(0,1fr)}
 }
 
-/* The copper field extends around the whole Orb, not only one corner. */
-.hero .stage{background:#1b1716;overflow:hidden;border-radius:6px}
-.hero .stage::before{inset:0;background:radial-gradient(circle at 1px 1px,#d096744d 1px,transparent 1.65px) center/12px 12px;opacity:.78;mask-image:radial-gradient(ellipse at center,#000 10%,#000a 64%,#0005 100%)}
-.hero .stage::after{inset:-10%;background:radial-gradient(ellipse at center,#a15d3f4f 0%,#82482f31 43%,transparent 73%);opacity:.8}
+/* Use the same paper tones and fine rules as the rest of the catalog. */
+.hero .stage{background:transparent;overflow:hidden;border-radius:0}
+.hero .stage::before{
+ inset:50% clamp(18px,5.5vw,48px) auto;
+ height:1px;
+ mask-image:none;
+ background:linear-gradient(to right,var(--line) 0%,var(--line) 27%,transparent 39%,transparent 61%,var(--line) 73%,var(--line) 100%);
+}
+.hero .stage::after{content:none}
 @media(max-width:819px){
  .hero{padding-block-end:0}
- .hero .stage{margin-inline:calc(-1 * clamp(18px,5.5vw,48px));min-height:clamp(190px,52vw,350px);border-radius:0;mask-image:linear-gradient(to bottom,transparent 0%,#0004 6%,#000b 12%,#000 18%)}
+ .hero .stage{
+  margin-inline:calc(-1 * clamp(18px,5.5vw,48px));
+  min-height:clamp(190px,52vw,350px);
+  background:linear-gradient(to bottom,var(--paper) 0%,var(--paper) 18%,var(--surface) 100%);
+ }
 }
 @keyframes zero-orb-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@keyframes zero-orb-copper{0%,100%{opacity:.75}50%{opacity:1}}
 @media(prefers-reduced-motion:no-preference){
  .hero .orb{animation:zero-orb-float 7s ease-in-out infinite}
- .hero .stage::after{animation:zero-orb-copper 8s ease-in-out infinite}
 }
